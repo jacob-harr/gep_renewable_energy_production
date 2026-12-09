@@ -4,15 +4,18 @@ NatCap TEEMs Global GEP: Renewable Energy — Pipeline Runner
 Runs the pipeline in order:
 
   01  01_data_cleaner.py                     clean data in ../data/raw
-                                            -> ../data/{}
-  02  02_run_renewable_energy_provisions.py  compute GEP (2019 USD)
+                                            -> ../data/IRENA_prod_by_country.csv
+                                            -> ../data/WB_price_data.csv
+  02  02_run_renewable_energy_provisions.py  compute GEP (2019 USD) with the
+                                            LCOE resource-rent lambda
                                             -> ../output/*_provision_gep.csv
-  03  03_results_vis.py                      CF/lambda diagnostics + figures
+                                            -> ../output/diagnostics/lcoe_*.csv
+  03  03_results_vis.py                      LCOE/lambda diagnostics + figures
                                             -> ../output/diagnostics/
 
-Note: GEP is reported in 2019 USD — there is no PPP conversion. Stage 01
-still runs to refresh ../data/WB_PPP_data.csv, but stage 02 no longer
-consumes it.
+Stage 02 also reads ../data/IRENA_LCOE.csv (IRENA LCOE by country,
+region or global, in 2019 USD/kWh), which is not produced by stage 01.
+GEP is reported in 2019 USD; there is no PPP conversion.
 
 Each stage runs as a subprocess from this script's directory, so the
 scripts' relative paths (../data, ../output) resolve correctly. If any

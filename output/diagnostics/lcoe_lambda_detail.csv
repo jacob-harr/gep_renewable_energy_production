@@ -1,0 +1,392 @@
+Country,ISO3 code,cost_region,Group Technology,Q,P,LCOE_w,lambda_raw,lambda,lcoe_source,lcoe_category
+Austria,AUT,Europe,Geothermal energy,0.2,102000.0,71900.0,0.2950980392156863,0.2950980392156863,global row,Global
+Chile,CHL,South America,Geothermal energy,202.0,102000.0,71900.0,0.2950980392156863,0.2950980392156863,global row,Global
+China,CHN,Other Asia,Geothermal energy,143.5,146000.0,71900.0,0.5075342465753425,0.5075342465753425,global row,Global
+Costa Rica,CRI,Central America and the Caribbean,Geothermal energy,1512.575,144000.0,71900.0,0.5006944444444444,0.5006944444444444,global row,Global
+Croatia,HRV,Europe,Geothermal energy,91.9,168000.0,71900.0,0.5720238095238095,0.5720238095238095,global row,Global
+El Salvador,SLV,Central America and the Caribbean,Geothermal energy,1474.001,195000.0,71900.0,0.6312820512820513,0.6312820512820513,global row,Global
+France,FRA,Europe,Geothermal energy,128.486,136000.0,71900.0,0.4713235294117647,0.4713235294117647,global row,Global
+Germany,DEU,Europe,Geothermal energy,197.0,256000.0,71900.0,0.719140625,0.719140625,global row,Global
+Guadeloupe,GLP,Central America and the Caribbean,Geothermal energy,109.468,,71900.0,,,global row,Global
+Guatemala,GTM,Central America and the Caribbean,Geothermal energy,262.137,201000.0,71900.0,0.6422885572139303,0.6422885572139303,global row,Global
+Honduras,HND,Central America and the Caribbean,Geothermal energy,295.918,208000.0,71900.0,0.6543269230769231,0.6543269230769231,global row,Global
+Hungary,HUN,Europe,Geothermal energy,18.0,180000.0,71900.0,0.6005555555555555,0.6005555555555555,global row,Global
+Iceland,ISL,Europe,Geothermal energy,6018.138,122000.0,71900.0,0.41065573770491803,0.41065573770491803,global row,Global
+Indonesia,IDN,Other Asia,Geothermal energy,14100.0,109000.0,71900.0,0.3403669724770642,0.3403669724770642,global row,Global
+Italy,ITA,Europe,Geothermal energy,6074.86,168000.0,71900.0,0.5720238095238095,0.5720238095238095,global row,Global
+Japan,JPN,Other Asia,Geothermal energy,2847.0,212000.0,71900.0,0.6608490566037736,0.6608490566037736,global row,Global
+Kenya,KEN,Africa,Geothermal energy,5383.855,217000.0,71900.0,0.6686635944700461,0.6686635944700461,global row,Global
+Mexico,MEX,Central America and the Caribbean,Geothermal energy,5351.0,165000.0,71900.0,0.5642424242424242,0.5642424242424242,global row,Global
+New Zealand,NZL,Oceania,Geothermal energy,8261.0,120000.0,71900.0,0.4008333333333333,0.4008333333333333,global row,Global
+Nicaragua,NIC,Central America and the Caribbean,Geothermal energy,778.13,334000.0,71900.0,0.7847305389221557,0.7847305389221557,global row,Global
+Papua New Guinea,PNG,Oceania,Geothermal energy,96.0,289000.0,71900.0,0.7512110726643598,0.7512110726643598,global row,Global
+Philippines (the),PHL,Other Asia,Geothermal energy,10690.804,181000.0,71900.0,0.6027624309392265,0.6027624309392265,global row,Global
+Portugal,PRT,Europe,Geothermal energy,215.36,222000.0,71900.0,0.6761261261261261,0.6761261261261261,global row,Global
+Russian Federation (the),RUS,Eurasia,Geothermal energy,432.7,84000.0,71900.0,0.14404761904761904,0.14404761904761904,global row,Global
+Thailand,THA,Other Asia,Geothermal energy,1.246,137000.0,71900.0,0.4751824817518248,0.4751824817518248,global row,Global
+Türkiye,TUR,Eurasia,Geothermal energy,8951.74,89000.0,71900.0,0.19213483146067414,0.19213483146067414,global row,Global
+United States of America (the),USA,North America,Geothermal energy,18364.0,181000.0,71900.0,0.6027624309392265,0.6027624309392265,global row,Global
+Afghanistan,AFG,Other Asia,Solar energy,55.848,180000.0,95000.0,0.4722222222222222,0.4722222222222222,median of 7 listed in Other Asia,Regional
+Albania,ALB,Europe,Solar energy,22.196,94000.0,138000.0,-0.46808510638297873,0.0,median of 7 listed in Europe,Regional
+Algeria,DZA,Africa,Solar energy,711.045,21000.0,121094.7408391874,-4.766416230437495,0.0,median of 1 listed in Africa,Regional
+American Samoa,ASM,Oceania,Solar energy,7.435,,75000.0,,,median of 1 listed in Oceania,Regional
+Andorra,AND,Europe,Solar energy,0.723,,138000.0,,,median of 7 listed in Europe,Regional
+Angola,AGO,Africa,Solar energy,1.939,37000.0,102000.0,-1.7567567567567568,0.0,median of 1 listed in Africa,Regional
+Anguilla,AIA,Central America and the Caribbean,Solar energy,2.683,,89500.0,,,median of 2 listed in Americas,Regional
+Antigua and Barbuda,ATG,Central America and the Caribbean,Solar energy,13.715,449000.0,89500.0,0.8006681514476615,0.8006681514476615,median of 2 listed in Americas,Regional
+Argentina,ARG,South America,Solar energy,800.947,108000.0,111000.0,-0.027777777777777776,0.0,median of 1 listed in South America,Regional
+Armenia,ARM,Eurasia,Solar energy,23.6,77000.0,78000.0,-0.012987012987012988,0.0,median of 1 listed in Eurasia,Regional
+Aruba,ABW,Central America and the Caribbean,Solar energy,25.996,,89500.0,,,median of 2 listed in Americas,Regional
+Australia,AUS,Oceania,Solar energy,14848.0,204000.0,75052.12823275862,0.6320974106237323,0.6320974106237323,own country,Own country
+Austria,AUT,Europe,Solar energy,1702.093,102000.0,138000.0,-0.35294117647058826,0.0,median of 7 listed in Europe,Regional
+Azerbaijan,AZE,Eurasia,Solar energy,44.2,48000.0,78000.0,-0.625,0.0,median of 1 listed in Eurasia,Regional
+Bahamas (the),BHS,Central America and the Caribbean,Solar energy,4.659,285000.0,89500.0,0.6859649122807018,0.6859649122807018,median of 2 listed in Americas,Regional
+Bahrain,BHR,Middle East,Solar energy,18.0,60000.0,95000.0,-0.5833333333333334,0.0,median of 7 listed in Other Asia,Regional
+Bangladesh,BGD,Other Asia,Solar energy,374.03,97000.0,95000.0,0.020618556701030927,0.020618556701030927,median of 7 listed in Other Asia,Regional
+Barbados,BRB,Central America and the Caribbean,Solar energy,39.204,266000.0,89500.0,0.6635338345864662,0.6635338345864662,median of 2 listed in Americas,Regional
+Belarus,BLR,Europe,Solar energy,181.0,147000.0,138000.0,0.061224489795918366,0.061224489795918366,median of 7 listed in Europe,Regional
+Belgium,BEL,Europe,Solar energy,4252.5,167000.0,138000.0,0.17365269461077845,0.17365269461077845,median of 7 listed in Europe,Regional
+Belize,BLZ,Central America and the Caribbean,Solar energy,9.435,226000.0,89500.0,0.6039823008849557,0.6039823008849557,median of 2 listed in Americas,Regional
+Benin,BEN,Africa,Solar energy,5.599,207000.0,102000.0,0.5072463768115942,0.5072463768115942,median of 1 listed in Africa,Regional
+Bhutan,BTN,Other Asia,Solar energy,0.385,59000.0,95000.0,-0.6101694915254238,0.0,median of 7 listed in Other Asia,Regional
+Bolivia (Plurinational State of),BOL,South America,Solar energy,187.516,175000.0,111000.0,0.3657142857142857,0.3657142857142857,median of 1 listed in South America,Regional
+"Bonaire, Sint Eustatius and Saba",BES,Central America and the Caribbean,Solar energy,9.141,,89500.0,,,median of 2 listed in Americas,Regional
+Bosnia and Herzegovina,BIH,Europe,Solar energy,30.0,116000.0,138000.0,-0.1896551724137931,0.0,median of 7 listed in Europe,Regional
+Botswana,BWA,Africa,Solar energy,5.941,163000.0,102000.0,0.37423312883435583,0.37423312883435583,median of 1 listed in Africa,Regional
+Brazil,BRA,South America,Solar energy,6666.304999999999,175000.0,110999.99999999999,0.3657142857142858,0.3657142857142858,own country,Own country
+British Virgin Islands,VGB,Central America and the Caribbean,Solar energy,1.635,,89500.0,,,median of 2 listed in Americas,Regional
+Brunei Darussalam,BRN,Other Asia,Solar energy,1.079,50000.0,95000.0,-0.9,0.0,median of 7 listed in Other Asia,Regional
+Bulgaria,BGR,Europe,Solar energy,1417.286,107000.0,138000.0,-0.2897196261682243,0.0,median of 7 listed in Europe,Regional
+Burkina Faso,BFA,Africa,Solar energy,91.24000000000001,238000.0,101999.99999999999,0.5714285714285714,0.5714285714285714,median of 1 listed in Africa,Regional
+Burundi,BDI,Africa,Solar energy,2.9819999999999998,173000.0,102000.00000000001,0.41040462427745655,0.41040462427745655,median of 1 listed in Africa,Regional
+Cabo Verde,CPV,Africa,Solar energy,8.985,263000.0,102000.0,0.6121673003802282,0.6121673003802282,median of 1 listed in Africa,Regional
+Cambodia,KHM,Other Asia,Solar energy,139.71,182000.0,95000.0,0.47802197802197804,0.47802197802197804,median of 7 listed in Other Asia,Regional
+Cameroon,CMR,Africa,Solar energy,17.446,170000.0,102000.0,0.4,0.4,median of 1 listed in Africa,Regional
+Canada,CAN,North America,Solar energy,3752.0,123000.0,68000.0,0.44715447154471544,0.44715447154471544,median of 1 listed in North America,Regional
+Cayman Islands,CYM,Central America and the Caribbean,Solar energy,17.205,,89500.0,,,median of 2 listed in Americas,Regional
+Central African Republic (the),CAF,Africa,Solar energy,0.426,105000.0,102000.0,0.02857142857142857,0.02857142857142857,median of 1 listed in Africa,Regional
+Chad,TCD,Africa,Solar energy,0.881,212000.0,102000.0,0.5188679245283019,0.5188679245283019,median of 1 listed in Africa,Regional
+Chile,CHL,South America,Solar energy,6465.463,102000.0,111000.0,-0.08823529411764706,0.0,median of 1 listed in South America,Regional
+China,CHN,Other Asia,Solar energy,224541.51799999998,146000.0,67008.82251094429,0.5410354622538063,0.5410354622538063,own country,Own country
+"China, Hong Kong Special Administrative Region",HKG,Other Asia,Solar energy,15.699,161000.0,95000.0,0.40993788819875776,0.40993788819875776,median of 7 listed in Other Asia,Regional
+Chinese Taipei,TWN,Other Asia,Solar energy,4015.9,117000.0,95000.0,0.18803418803418803,0.18803418803418803,median of 7 listed in Other Asia,Regional
+Colombia,COL,South America,Solar energy,142.805,199000.0,111000.0,0.44221105527638194,0.44221105527638194,median of 1 listed in South America,Regional
+Comoros (the),COM,Africa,Solar energy,1.666,281000.0,102000.0,0.6370106761565836,0.6370106761565836,median of 1 listed in Africa,Regional
+Congo (the),COG,Africa,Solar energy,0.668,81000.0,102000.0,-0.25925925925925924,0.0,median of 1 listed in Africa,Regional
+Cook Islands (the),COK,Oceania,Solar energy,9.805,,75000.0,,,median of 1 listed in Oceania,Regional
+Costa Rica,CRI,Central America and the Caribbean,Solar energy,71.39999999999999,144000.0,89500.0,0.3784722222222222,0.3784722222222222,median of 2 listed in Americas,Regional
+Croatia,HRV,Europe,Solar energy,83.1,168000.0,138000.0,0.17857142857142858,0.17857142857142858,median of 7 listed in Europe,Regional
+Cuba,CUB,Central America and the Caribbean,Solar energy,191.804,,89500.0,,,median of 2 listed in Americas,Regional
+Curaçao,CUW,Central America and the Caribbean,Solar energy,20.44,,89500.0,,,median of 2 listed in Americas,Regional
+Cyprus,CYP,Europe,Solar energy,218.267,191000.0,138000.0,0.2774869109947644,0.2774869109947644,median of 7 listed in Europe,Regional
+Czechia,CZE,Europe,Solar energy,2316.154,138000.0,138000.0,0.0,0.0,median of 7 listed in Europe,Regional
+Côte d'Ivoire,CIV,Africa,Solar energy,5.5,126000.0,102000.0,0.19047619047619047,0.19047619047619047,median of 1 listed in Africa,Regional
+Democratic People's Republic of Korea (the),PRK,Other Asia,Solar energy,83.807,,95000.0,,,median of 7 listed in Other Asia,Regional
+Democratic Republic of the Congo (the),COD,Africa,Solar energy,12.26,100000.0,102000.0,-0.02,0.0,median of 1 listed in Africa,Regional
+Denmark,DNK,Europe,Solar energy,963.269,242000.0,138000.0,0.4297520661157025,0.4297520661157025,median of 7 listed in Europe,Regional
+Djibouti,DJI,Africa,Solar energy,0.6,262000.0,102000.0,0.6106870229007634,0.6106870229007634,median of 1 listed in Africa,Regional
+Dominica,DMA,Central America and the Caribbean,Solar energy,0.178,368000.0,89500.0,0.7567934782608695,0.7567934782608695,median of 2 listed in Americas,Regional
+Dominican Republic (the),DOM,Central America and the Caribbean,Solar energy,372.30499999999995,201000.0,89500.0,0.554726368159204,0.554726368159204,median of 2 listed in Americas,Regional
+Ecuador,ECU,South America,Solar energy,37.617,119000.0,111000.0,0.06722689075630252,0.06722689075630252,median of 1 listed in South America,Regional
+Egypt,EGY,Africa,Solar energy,1489.0,97000.0,152228.73203492278,-0.5693683714940493,0.0,median of 1 listed in Africa,Regional
+El Salvador,SLV,Central America and the Caribbean,Solar energy,576.43,195000.0,89500.0,0.541025641025641,0.541025641025641,median of 2 listed in Americas,Regional
+Equatorial Guinea,GNQ,Africa,Solar energy,0.413,174000.0,102000.0,0.41379310344827586,0.41379310344827586,median of 1 listed in Africa,Regional
+Eritrea,ERI,Africa,Solar energy,49.583,,102000.0,,,median of 1 listed in Africa,Regional
+Estonia,EST,Europe,Solar energy,73.5,103000.0,138000.0,-0.33980582524271846,0.0,median of 7 listed in Europe,Regional
+Eswatini,SWZ,Africa,Solar energy,0.133,165000.0,102000.0,0.38181818181818183,0.38181818181818183,median of 1 listed in Africa,Regional
+Ethiopia,ETH,Africa,Solar energy,19.754,36000.0,102000.0,-1.8333333333333333,0.0,median of 1 listed in Africa,Regional
+Falkland Islands (Malvinas),FLK,South America,Solar energy,0.123,,111000.0,,,median of 1 listed in South America,Regional
+Fiji,FJI,Oceania,Solar energy,11.079,218000.0,75000.0,0.6559633027522935,0.6559633027522935,median of 1 listed in Oceania,Regional
+Finland,FIN,Europe,Solar energy,147.182,133000.0,138000.0,-0.03759398496240601,0.0,median of 7 listed in Europe,Regional
+France,FRA,Europe,Solar energy,12165.282000000001,136000.0,149000.0,-0.09558823529411764,0.0,own country,Own country
+French Guiana,GUF,South America,Solar energy,50.815,,111000.0,,,median of 1 listed in South America,Regional
+French Polynesia,PYF,Oceania,Solar energy,39.7,,75000.0,,,median of 1 listed in Oceania,Regional
+Gabon,GAB,Africa,Solar energy,0.13,191000.0,102000.0,0.46596858638743455,0.46596858638743455,median of 1 listed in Africa,Regional
+Gambia (the),GMB,Africa,Solar energy,2.915,202000.0,102000.0,0.49504950495049505,0.49504950495049505,median of 1 listed in Africa,Regional
+Georgia,GEO,Eurasia,Solar energy,3.556,66000.0,78000.0,-0.18181818181818182,0.0,median of 1 listed in Eurasia,Regional
+Germany,DEU,Europe,Solar energy,44383.0,256000.0,138000.0,0.4609375,0.4609375,own country,Own country
+Ghana,GHA,Africa,Solar energy,190.417,236000.0,102000.0,0.5677966101694916,0.5677966101694916,median of 1 listed in Africa,Regional
+Greece,GRC,Europe,Solar energy,4428.51,204000.0,138000.0,0.3235294117647059,0.3235294117647059,median of 7 listed in Europe,Regional
+Greenland,GRL,North America,Solar energy,0.122,,68000.0,,,median of 1 listed in North America,Regional
+Grenada,GRD,Central America and the Caribbean,Solar energy,3.734,309000.0,89500.0,0.7103559870550162,0.7103559870550162,median of 2 listed in Americas,Regional
+Guadeloupe,GLP,Central America and the Caribbean,Solar energy,102.86,,89500.0,,,median of 2 listed in Americas,Regional
+Guam,GUM,Oceania,Solar energy,77.197,,75000.0,,,median of 1 listed in Oceania,Regional
+Guatemala,GTM,Central America and the Caribbean,Solar energy,244.945,201000.0,89500.0,0.554726368159204,0.554726368159204,median of 2 listed in Americas,Regional
+Guinea,GIN,Africa,Solar energy,21.719,203000.0,102000.0,0.4975369458128079,0.4975369458128079,median of 1 listed in Africa,Regional
+Guinea-Bissau,GNB,Africa,Solar energy,2.946,273000.0,102000.0,0.6263736263736264,0.6263736263736264,median of 1 listed in Africa,Regional
+Guyana,GUY,South America,Solar energy,10.207,328000.0,110999.99999999999,0.6615853658536586,0.6615853658536586,median of 1 listed in South America,Regional
+Haiti,HTI,Central America and the Caribbean,Solar energy,4.9239999999999995,211000.0,89500.0,0.5758293838862559,0.5758293838862559,median of 2 listed in Americas,Regional
+Honduras,HND,Central America and the Caribbean,Solar energy,1126.614,208000.0,89500.0,0.5697115384615384,0.5697115384615384,median of 2 listed in Americas,Regional
+Hungary,HUN,Europe,Solar energy,1497.0,180000.0,138000.0,0.23333333333333334,0.23333333333333334,median of 7 listed in Europe,Regional
+Iceland,ISL,Europe,Solar energy,5.419,122000.0,138000.0,-0.13114754098360656,0.0,median of 7 listed in Europe,Regional
+India,IND,Other Asia,Solar energy,43933.395000000004,182000.0,64156.34493988002,0.6474926102204395,0.6474926102204395,own country,Own country
+Indonesia,IDN,Other Asia,Solar energy,118.0,109000.0,95000.0,0.12844036697247707,0.12844036697247707,median of 7 listed in Other Asia,Regional
+Iran (Islamic Republic of),IRN,Middle East,Solar energy,510.473,52000.0,95000.0,-0.8269230769230769,0.0,median of 7 listed in Other Asia,Regional
+Iraq,IRQ,Middle East,Solar energy,376.545,85000.0,95000.0,-0.11764705882352941,0.0,median of 7 listed in Other Asia,Regional
+Ireland,IRL,Europe,Solar energy,33.261,190000.0,138000.0,0.2736842105263158,0.2736842105263158,median of 7 listed in Europe,Regional
+Israel,ISR,Middle East,Solar energy,3115.0,118000.0,112670.9470304976,0.04516146584324069,0.04516146584324069,median of 7 listed in Other Asia,Regional
+Italy,ITA,Europe,Solar energy,23701.375,168000.0,109050.00237328003,0.3508928430161903,0.3508928430161903,own country,Own country
+Jamaica,JAM,Central America and the Caribbean,Solar energy,89.962,264000.0,89500.0,0.6609848484848485,0.6609848484848485,median of 2 listed in Americas,Regional
+Japan,JPN,Other Asia,Solar energy,69381.0,212000.0,163000.0,0.23113207547169812,0.23113207547169812,own country,Own country
+Jordan,JOR,Middle East,Solar energy,2087.173,246000.0,95000.0,0.6138211382113821,0.6138211382113821,median of 7 listed in Other Asia,Regional
+Kazakhstan,KAZ,Eurasia,Solar energy,563.14,44000.0,78000.0,-0.7727272727272727,0.0,median of 1 listed in Eurasia,Regional
+Kenya,KEN,Africa,Solar energy,112.336,217000.0,102000.0,0.5299539170506913,0.5299539170506913,median of 1 listed in Africa,Regional
+Kiribati,KIR,Oceania,Solar energy,5.534000000000001,413000.0,75000.0,0.8184019370460048,0.8184019370460048,median of 1 listed in Oceania,Regional
+Kosovo,XKX,Europe,Solar energy,10.55,95000.0,138000.0,-0.45263157894736844,0.0,median of 7 listed in Europe,Regional
+Kuwait,KWT,Middle East,Solar energy,58.538000000000004,7000.0,101781.54361269603,-13.540220516099433,0.0,median of 7 listed in Other Asia,Regional
+Lao People's Democratic Republic (the),LAO,Other Asia,Solar energy,45.159000000000006,132000.0,95000.00000000001,0.28030303030303017,0.28030303030303017,median of 7 listed in Other Asia,Regional
+Latvia,LVA,Europe,Solar energy,3.137,114000.0,138000.0,-0.21052631578947367,0.0,median of 7 listed in Europe,Regional
+Lebanon,LBN,Middle East,Solar energy,111.712,130000.0,95000.0,0.2692307692307692,0.2692307692307692,median of 7 listed in Other Asia,Regional
+Lesotho,LSO,Africa,Solar energy,1.0310000000000001,139000.0,102000.0,0.26618705035971224,0.26618705035971224,median of 1 listed in Africa,Regional
+Liberia,LBR,Africa,Solar energy,2.178,390000.0,102000.0,0.7384615384615385,0.7384615384615385,median of 1 listed in Africa,Regional
+Libya,LBY,Africa,Solar energy,7.791,126000.0,102000.0,0.19047619047619047,0.19047619047619047,median of 1 listed in Africa,Regional
+Lithuania,LTU,Europe,Solar energy,91.10000000000001,95000.0,138000.0,-0.45263157894736844,0.0,median of 7 listed in Europe,Regional
+Luxembourg,LUX,Europe,Solar energy,130.385,121000.0,138000.0,-0.14049586776859505,0.0,median of 7 listed in Europe,Regional
+Madagascar,MDG,Africa,Solar energy,38.208000000000006,113000.0,102000.0,0.09734513274336283,0.09734513274336283,median of 1 listed in Africa,Regional
+Malawi,MWI,Africa,Solar energy,6.429,172000.0,102000.0,0.4069767441860465,0.4069767441860465,median of 1 listed in Africa,Regional
+Malaysia,MYS,Other Asia,Solar energy,481.26,120000.0,95000.0,0.20833333333333334,0.20833333333333334,own country,Own country
+Maldives,MDV,Other Asia,Solar energy,30.908,394000.0,95000.0,0.7588832487309645,0.7588832487309645,median of 7 listed in Other Asia,Regional
+Mali,MLI,Africa,Solar energy,17.060000000000002,142000.0,102000.0,0.28169014084507044,0.28169014084507044,median of 1 listed in Africa,Regional
+Malta,MLT,Europe,Solar energy,195.386,190000.0,138000.0,0.2736842105263158,0.2736842105263158,median of 7 listed in Europe,Regional
+Marshall Islands (the),MHL,Oceania,Solar energy,2.2960000000000003,406000.0,75000.0,0.8152709359605911,0.8152709359605911,median of 1 listed in Oceania,Regional
+Martinique,MTQ,Central America and the Caribbean,Solar energy,85.33,,89500.0,,,median of 2 listed in Americas,Regional
+Mauritania,MRT,Africa,Solar energy,149.0,176000.0,102000.0,0.42045454545454547,0.42045454545454547,median of 1 listed in Africa,Regional
+Mauritius,MUS,Africa,Solar energy,135.68800000000002,205000.0,102000.0,0.5024390243902439,0.5024390243902439,median of 1 listed in Africa,Regional
+Mayotte,MYT,Africa,Solar energy,24.883,,102000.0,,,median of 1 listed in Africa,Regional
+Mexico,MEX,Central America and the Caribbean,Solar energy,7061.37,165000.0,89500.0,0.4575757575757576,0.4575757575757576,median of 2 listed in Americas,Regional
+Micronesia (Federated States of),FSM,Oceania,Solar energy,1.649,414000.0,75000.0,0.8188405797101449,0.8188405797101449,median of 1 listed in Oceania,Regional
+Mongolia,MNG,Other Asia,Solar energy,116.794,56000.0,95000.0,-0.6964285714285714,0.0,median of 7 listed in Other Asia,Regional
+Morocco,MAR,Africa,Solar energy,1608.9789999999998,124000.0,177190.00558739426,-0.42895165796285695,0.0,global row,Global
+Mozambique,MOZ,Africa,Solar energy,32.584,96000.0,102000.0,-0.0625,0.0,median of 1 listed in Africa,Regional
+Myanmar,MMR,Other Asia,Solar energy,85.28999999999999,81000.0,95000.0,-0.1728395061728395,0.0,median of 7 listed in Other Asia,Regional
+Namibia,NAM,Africa,Solar energy,356.031,151000.0,102000.0,0.32450331125827814,0.32450331125827814,median of 1 listed in Africa,Regional
+Nauru,NRU,Oceania,Solar energy,1.549,,75000.0,,,median of 1 listed in Oceania,Regional
+Nepal,NPL,Other Asia,Solar energy,83.78,120000.0,95000.0,0.20833333333333334,0.20833333333333334,median of 7 listed in Other Asia,Regional
+Netherlands (Kingdom of the),NLD,Europe,Solar energy,5399.405,144000.0,128000.0,0.1111111111111111,0.1111111111111111,own country,Own country
+New Caledonia,NCL,Oceania,Solar energy,116.121,,75000.0,,,median of 1 listed in Oceania,Regional
+New Zealand,NZL,Oceania,Solar energy,128.0,120000.0,75000.0,0.375,0.375,median of 1 listed in Oceania,Regional
+Nicaragua,NIC,Central America and the Caribbean,Solar energy,25.619999999999997,334000.0,89500.00000000001,0.7320359281437125,0.7320359281437125,median of 2 listed in Americas,Regional
+Niger (the),NER,Africa,Solar energy,23.639,213000.0,102000.0,0.5211267605633803,0.5211267605633803,median of 1 listed in Africa,Regional
+Nigeria,NGA,Africa,Solar energy,54.471,119000.0,102000.0,0.14285714285714285,0.14285714285714285,median of 1 listed in Africa,Regional
+Niue,NIU,Oceania,Solar energy,0.469,,75000.0,,,median of 1 listed in Oceania,Regional
+North Macedonia,MKD,Europe,Solar energy,23.225,155000.0,138000.0,0.10967741935483871,0.10967741935483871,median of 7 listed in Europe,Regional
+Norway,NOR,Europe,Solar energy,106.645,101000.0,138000.0,-0.36633663366336633,0.0,median of 7 listed in Europe,Regional
+Oman,OMN,Middle East,Solar energy,50.57,60000.0,95000.0,-0.5833333333333334,0.0,median of 7 listed in Other Asia,Regional
+Pakistan,PAK,Other Asia,Solar energy,920.847,217000.0,95000.0,0.5622119815668203,0.5622119815668203,median of 7 listed in Other Asia,Regional
+Palau,PLW,Oceania,Solar energy,3.508,321000.0,75000.0,0.7663551401869159,0.7663551401869159,median of 1 listed in Oceania,Regional
+Panama,PAN,Central America and the Caribbean,Solar energy,335.326,254000.0,89500.0,0.6476377952755905,0.6476377952755905,median of 2 listed in Americas,Regional
+Papua New Guinea,PNG,Oceania,Solar energy,4.343999999999999,289000.0,75000.0,0.740484429065744,0.740484429065744,median of 1 listed in Oceania,Regional
+Paraguay,PRY,South America,Solar energy,0.118,66000.0,111000.0,-0.6818181818181818,0.0,median of 1 listed in South America,Regional
+Peru,PER,South America,Solar energy,822.571,195000.0,111000.0,0.4307692307692308,0.4307692307692308,median of 1 listed in South America,Regional
+Philippines (the),PHL,Other Asia,Solar energy,1282.5140000000001,181000.0,95000.0,0.47513812154696133,0.47513812154696133,median of 7 listed in Other Asia,Regional
+Poland,POL,Europe,Solar energy,710.673,137000.0,138000.0,-0.0072992700729927005,0.0,median of 7 listed in Europe,Regional
+Portugal,PRT,Europe,Solar energy,1342.2520000000002,222000.0,138000.0,0.3783783783783784,0.3783783783783784,median of 7 listed in Europe,Regional
+Puerto Rico,PRI,Central America and the Caribbean,Solar energy,498.082,243000.0,89500.0,0.6316872427983539,0.6316872427983539,median of 2 listed in Americas,Regional
+Qatar,QAT,Middle East,Solar energy,8.364,37000.0,95000.0,-1.5675675675675675,0.0,median of 7 listed in Other Asia,Regional
+Republic of Korea (the),KOR,Other Asia,Solar energy,12996.0,114000.0,125000.0,-0.09649122807017543,0.0,own country,Own country
+Republic of Moldova (the),MDA,Europe,Solar energy,1.437,85000.0,138000.0,-0.6235294117647059,0.0,median of 7 listed in Europe,Regional
+Romania,ROU,Europe,Solar energy,1777.615,92000.0,138000.0,-0.5,0.0,median of 7 listed in Europe,Regional
+Russian Federation (the),RUS,Eurasia,Solar energy,940.4,84000.0,78000.0,0.07142857142857142,0.07142857142857142,median of 1 listed in Eurasia,Regional
+Rwanda,RWA,Africa,Solar energy,31.042,137000.0,102000.0,0.25547445255474455,0.25547445255474455,median of 1 listed in Africa,Regional
+Réunion,REU,Africa,Solar energy,261.738,,102000.0,,,median of 1 listed in Africa,Regional
+Saint Barthélemy,BLM,Central America and the Caribbean,Solar energy,0.041,,89500.0,,,median of 2 listed in Americas,Regional
+Saint Kitts and Nevis,KNA,Central America and the Caribbean,Solar energy,3.1799999999999997,306000.0,89500.00000000001,0.7075163398692811,0.7075163398692811,median of 2 listed in Americas,Regional
+Saint Lucia,LCA,Central America and the Caribbean,Solar energy,8.138,321000.0,89500.0,0.721183800623053,0.721183800623053,median of 2 listed in Americas,Regional
+Saint Martin (French Part),MAF,Central America and the Caribbean,Solar energy,0.446,,89500.0,,,median of 2 listed in Americas,Regional
+Saint Vincent and the Grenadines,VCT,Central America and the Caribbean,Solar energy,1.662,346000.0,89500.0,0.7413294797687862,0.7413294797687862,median of 2 listed in Americas,Regional
+Samoa,WSM,Oceania,Solar energy,23.714,385000.0,75000.0,0.8051948051948052,0.8051948051948052,median of 1 listed in Oceania,Regional
+Sao Tome and Principe,STP,Africa,Solar energy,0.363,183000.0,102000.0,0.4426229508196721,0.4426229508196721,median of 1 listed in Africa,Regional
+Saudi Arabia,SAU,Middle East,Solar energy,261.0,74000.0,157226.05363984674,-1.1246764005384695,0.0,global row,Global
+Senegal,SEN,Africa,Solar energy,258.109,182000.0,102000.0,0.43956043956043955,0.43956043956043955,median of 1 listed in Africa,Regional
+Serbia,SRB,Europe,Solar energy,27.862000000000002,107000.0,138000.0,-0.2897196261682243,0.0,median of 7 listed in Europe,Regional
+Seychelles,SYC,Africa,Solar energy,6.907,321000.0,102000.0,0.6822429906542056,0.6822429906542056,median of 1 listed in Africa,Regional
+Sierra Leone,SLE,Africa,Solar energy,6.359,180000.0,102000.0,0.43333333333333335,0.43333333333333335,median of 1 listed in Africa,Regional
+Singapore,SGP,Other Asia,Solar energy,301.0,55000.0,95000.0,-0.7272727272727273,0.0,median of 7 listed in Other Asia,Regional
+Slovakia,SVK,Europe,Solar energy,589.0,156000.0,138000.0,0.11538461538461539,0.11538461538461539,median of 7 listed in Europe,Regional
+Slovenia,SVN,Europe,Solar energy,303.039,266000.0,138000.0,0.48120300751879697,0.48120300751879697,median of 7 listed in Europe,Regional
+Solomon Islands,SLB,Oceania,Solar energy,3.3689999999999998,716000.0,75000.0,0.8952513966480447,0.8952513966480447,median of 1 listed in Oceania,Regional
+Somalia,SOM,Africa,Solar energy,3.8,,102000.0,,,median of 1 listed in Africa,Regional
+South Africa,ZAF,Africa,Solar energy,6850.99,161000.0,125136.51019779623,0.2227545950447439,0.2227545950447439,own country,Own country
+South Sudan,SSD,Africa,Solar energy,1.205,,102000.0,,,median of 1 listed in Africa,Regional
+Spain,ESP,Europe,Solar energy,15103.0,260000.0,141628.28577103888,0.4552758239575428,0.4552758239575428,own country,Own country
+Sri Lanka,LKA,Other Asia,Solar energy,330.095,173000.0,95000.0,0.4508670520231214,0.4508670520231214,median of 7 listed in Other Asia,Regional
+State of Palestine (the),PSE,Middle East,Solar energy,123.338,176000.0,95000.0,0.4602272727272727,0.4602272727272727,median of 7 listed in Other Asia,Regional
+Sudan (the),SDN,Africa,Solar energy,21.547,24000.0,102000.0,-3.25,0.0,median of 1 listed in Africa,Regional
+Suriname,SUR,South America,Solar energy,11.666,72000.0,111000.0,-0.5416666666666666,0.0,median of 1 listed in South America,Regional
+Sweden,SWE,Europe,Solar energy,679.0,104000.0,138000.0,-0.3269230769230769,0.0,median of 7 listed in Europe,Regional
+Switzerland,CHE,Europe,Solar energy,2178.0,136000.0,188000.0,-0.38235294117647056,0.0,own country,Own country
+Syrian Arab Republic (the),SYR,Middle East,Solar energy,4.3,78000.0,95000.0,-0.21794871794871795,0.0,median of 7 listed in Other Asia,Regional
+Thailand,THA,Other Asia,Solar energy,5145.717000000001,137000.0,106104.27118319953,0.22551626873576988,0.22551626873576988,own country,Own country
+Timor-Leste,TLS,Other Asia,Solar energy,0.918,234000.0,95000.0,0.594017094017094,0.594017094017094,median of 7 listed in Other Asia,Regional
+Togo,TGO,Africa,Solar energy,12.131,176000.0,102000.0,0.42045454545454547,0.42045454545454547,median of 1 listed in Africa,Regional
+Tokelau,TKL,Oceania,Solar energy,1.655,,75000.0,,,median of 1 listed in Oceania,Regional
+Tonga,TON,Oceania,Solar energy,7.795,362000.0,75000.0,0.7928176795580111,0.7928176795580111,median of 1 listed in Oceania,Regional
+Trinidad and Tobago,TTO,Central America and the Caribbean,Solar energy,6.228,66000.0,89500.0,-0.3560606060606061,0.0,median of 2 listed in Americas,Regional
+Tunisia,TUN,Africa,Solar energy,258.0,77000.0,102000.0,-0.3246753246753247,0.0,median of 1 listed in Africa,Regional
+Turks and Caicos Islands,TCA,Central America and the Caribbean,Solar energy,1.466,,89500.0,,,median of 2 listed in Americas,Regional
+Tuvalu,TUV,Oceania,Solar energy,1.791,,75000.0,,,median of 1 listed in Oceania,Regional
+Türkiye,TUR,Eurasia,Solar energy,9252.894,89000.0,78041.75082952426,0.12312639517388474,0.12312639517388474,own country,Own country
+Uganda,UGA,Africa,Solar energy,119.475,169000.0,102000.0,0.39644970414201186,0.39644970414201186,median of 1 listed in Africa,Regional
+Ukraine,UKR,Europe,Solar energy,3674.807,64000.0,138000.0,-1.15625,0.0,median of 7 listed in Europe,Regional
+United Arab Emirates (the),ARE,Middle East,Solar energy,3663.458,109000.0,101837.31054102436,0.06571274733005175,0.06571274733005175,median of 7 listed in Other Asia,Regional
+United Kingdom of Great Britain and Northern Ireland (the),GBR,Europe,Solar energy,12418.06,177000.0,265000.0,-0.4971751412429379,0.0,own country,Own country
+United Republic of Tanzania (the),TZA,Africa,Solar energy,27.942,126000.0,102000.0,0.19047619047619047,0.19047619047619047,median of 1 listed in Africa,Regional
+United States Virgin Islands,VIR,Central America and the Caribbean,Solar energy,14.0,,89500.0,,,median of 2 listed in Americas,Regional
+United States of America (the),USA,North America,Solar energy,97478.0,181000.0,72931.98465294733,0.5970608582710092,0.5970608582710092,own country,Own country
+Uruguay,URY,South America,Solar energy,424.06899999999996,167000.0,111000.0,0.33532934131736525,0.33532934131736525,median of 1 listed in South America,Regional
+Uzbekistan,UZB,Eurasia,Solar energy,0.1,52000.0,78000.0,-0.5,0.0,median of 1 listed in Eurasia,Regional
+Vanuatu,VUT,Oceania,Solar energy,7.576,382000.0,75000.0,0.8036649214659686,0.8036649214659686,median of 1 listed in Oceania,Regional
+Venezuela (Bolivarian Republic of),VEN,South America,Solar energy,4.86,1238000.0,110999.99999999999,0.9103392568659128,0.9103392568659128,median of 1 listed in South America,Regional
+Viet Nam,VNM,Other Asia,Solar energy,4988.468,125000.0,82000.0,0.344,0.344,own country,Own country
+Yemen,YEM,Middle East,Solar energy,492.309,,95000.0,,,median of 7 listed in Other Asia,Regional
+Zambia,ZMB,Africa,Solar energy,108.75,46000.0,102000.0,-1.2173913043478262,0.0,median of 1 listed in Africa,Regional
+Zimbabwe,ZWE,Africa,Solar energy,16.907,124000.0,102000.0,0.1774193548387097,0.1774193548387097,median of 1 listed in Africa,Regional
+Afghanistan,AFG,Other Asia,Wind energy,0.123,180000.0,49000.0,0.7277777777777777,0.7277777777777777,median of 3 listed in Other Asia,Regional
+Algeria,DZA,Africa,Wind energy,10.0,21000.0,41000.0,-0.9523809523809523,0.0,global row,Global
+Argentina,ARG,South America,Wind energy,4996.866,108000.0,48000.0,0.5555555555555556,0.5555555555555556,median of 1 listed in South America,Regional
+Armenia,ARM,Eurasia,Wind energy,3.3,77000.0,63000.0,0.18181818181818182,0.18181818181818182,median of 1 listed in Eurasia,Regional
+Aruba,ABW,Central America and the Caribbean,Wind energy,130.986,,64000.0,,,median of 1 listed in Central America and the Caribbean,Regional
+Australia,AUS,Oceania,Wind energy,17712.0,204000.0,41000.0,0.7990196078431373,0.7990196078431373,global row,Global
+Austria,AUT,Europe,Wind energy,7450.076,102000.0,62000.0,0.39215686274509803,0.39215686274509803,median of 7 listed in Europe,Regional
+Azerbaijan,AZE,Eurasia,Wind energy,105.4,48000.0,63000.0,-0.3125,0.0,median of 1 listed in Eurasia,Regional
+Bahamas (the),BHS,Central America and the Caribbean,Wind energy,0.788,285000.0,64000.0,0.775438596491228,0.775438596491228,median of 1 listed in Central America and the Caribbean,Regional
+Bahrain,BHR,Middle East,Wind energy,1.2,60000.0,49000.0,0.18333333333333332,0.18333333333333332,median of 3 listed in Other Asia,Regional
+Bangladesh,BGD,Other Asia,Wind energy,5.0809999999999995,97000.0,49000.0,0.4948453608247423,0.4948453608247423,median of 3 listed in Other Asia,Regional
+Barbados,BRB,Central America and the Caribbean,Wind energy,0.056,266000.0,64000.0,0.7593984962406015,0.7593984962406015,median of 1 listed in Central America and the Caribbean,Regional
+Belarus,BLR,Europe,Wind energy,177.81,147000.0,62000.0,0.5782312925170068,0.5782312925170068,median of 7 listed in Europe,Regional
+Belgium,BEL,Europe,Wind energy,9755.400000000001,167000.0,90011.53207454331,0.46100878997279454,0.46100878997279454,median of 7 listed in Europe,Regional
+Belize,BLZ,Central America and the Caribbean,Wind energy,0.025,226000.0,64000.0,0.7168141592920354,0.7168141592920354,median of 1 listed in Central America and the Caribbean,Regional
+Bolivia (Plurinational State of),BOL,South America,Wind energy,70.219,175000.0,48000.0,0.7257142857142858,0.7257142857142858,median of 1 listed in South America,Regional
+"Bonaire, Sint Eustatius and Saba",BES,Central America and the Caribbean,Wind energy,32.059,,64000.0,,,median of 1 listed in Central America and the Caribbean,Regional
+Bosnia and Herzegovina,BIH,Europe,Wind energy,254.0,116000.0,62000.0,0.46551724137931033,0.46551724137931033,median of 7 listed in Europe,Regional
+Brazil,BRA,South America,Wind energy,55985.622,175000.0,48000.0,0.7257142857142858,0.7257142857142858,own country,Own country
+British Virgin Islands,VGB,Central America and the Caribbean,Wind energy,2.453,,64000.00000000001,,,median of 1 listed in Central America and the Caribbean,Regional
+Bulgaria,BGR,Europe,Wind energy,1316.988,107000.0,62000.0,0.4205607476635514,0.4205607476635514,median of 7 listed in Europe,Regional
+Cabo Verde,CPV,Africa,Wind energy,73.795,263000.0,41000.0,0.844106463878327,0.844106463878327,global row,Global
+Cambodia,KHM,Other Asia,Wind energy,0.3,182000.0,49000.0,0.7307692307692307,0.7307692307692307,median of 3 listed in Other Asia,Regional
+Canada,CAN,North America,Wind energy,32873.0,123000.0,73000.0,0.4065040650406504,0.4065040650406504,own country,Own country
+Cayman Islands,CYM,Central America and the Caribbean,Wind energy,1.402,,64000.00000000001,,,median of 1 listed in Central America and the Caribbean,Regional
+Chad,TCD,Africa,Wind energy,8.9,212000.0,41000.0,0.8066037735849056,0.8066037735849056,global row,Global
+Chile,CHL,South America,Wind energy,4895.225,102000.0,48000.0,0.5294117647058824,0.5294117647058824,median of 1 listed in South America,Regional
+China,CHN,Other Asia,Wind energy,406559.694,146000.0,48840.53451693123,0.6654757909799232,0.6654757909799232,own country,Own country
+"China, Hong Kong Special Administrative Region",HKG,Other Asia,Wind energy,0.988,161000.0,49000.0,0.6956521739130435,0.6956521739130435,median of 3 listed in Other Asia,Regional
+Chinese Taipei,TWN,Other Asia,Wind energy,1892.1999999999998,117000.0,59299.545502589586,0.4931662777556446,0.4931662777556446,median of 3 listed in Other Asia,Regional
+Colombia,COL,South America,Wind energy,63.324,199000.0,48000.0,0.7587939698492462,0.7587939698492462,median of 1 listed in South America,Regional
+Costa Rica,CRI,Central America and the Caribbean,Wind energy,1796.358,144000.0,64000.0,0.5555555555555556,0.5555555555555556,median of 1 listed in Central America and the Caribbean,Regional
+Croatia,HRV,Europe,Wind energy,1467.3,168000.0,62000.0,0.6309523809523809,0.6309523809523809,median of 7 listed in Europe,Regional
+Cuba,CUB,Central America and the Caribbean,Wind energy,65.986,,63999.99999999999,,,median of 1 listed in Central America and the Caribbean,Regional
+Curaçao,CUW,Central America and the Caribbean,Wind energy,223.714,,64000.0,,,median of 1 listed in Central America and the Caribbean,Regional
+Cyprus,CYP,Europe,Wind energy,238.565,191000.0,62000.0,0.675392670157068,0.675392670157068,median of 7 listed in Europe,Regional
+Czechia,CZE,Europe,Wind energy,700.014,138000.0,62000.0,0.5507246376811594,0.5507246376811594,median of 7 listed in Europe,Regional
+Democratic People's Republic of Korea (the),PRK,Other Asia,Wind energy,2.33,,49000.0,,,median of 3 listed in Other Asia,Regional
+Denmark,DNK,Europe,Wind energy,16149.832999999999,242000.0,70361.36800919242,0.7092505454165603,0.7092505454165603,own country,Own country
+Dominica,DMA,Central America and the Caribbean,Wind energy,0.598,368000.0,64000.0,0.8260869565217391,0.8260869565217391,median of 1 listed in Central America and the Caribbean,Regional
+Dominican Republic (the),DOM,Central America and the Caribbean,Wind energy,782.22,201000.0,64000.0,0.681592039800995,0.681592039800995,median of 1 listed in Central America and the Caribbean,Regional
+Ecuador,ECU,South America,Wind energy,85.52600000000001,119000.0,48000.0,0.5966386554621849,0.5966386554621849,median of 1 listed in South America,Regional
+Egypt,EGY,Africa,Wind energy,3001.445,97000.0,41000.0,0.5773195876288659,0.5773195876288659,global row,Global
+Eritrea,ERI,Africa,Wind energy,1.445,,41000.0,,,global row,Global
+Estonia,EST,Europe,Wind energy,687.0,103000.0,62000.0,0.39805825242718446,0.39805825242718446,median of 7 listed in Europe,Regional
+Ethiopia,ETH,Africa,Wind energy,848.0709999999999,36000.0,41000.00000000001,-0.1388888888888891,0.0,global row,Global
+Falkland Islands (Malvinas),FLK,South America,Wind energy,5.148,,48000.0,,,median of 1 listed in South America,Regional
+Faroe Islands,FRO,Europe,Wind energy,52.6,,62000.0,,,median of 7 listed in Europe,Regional
+Fiji,FJI,Oceania,Wind energy,3.419,218000.0,41000.0,0.8119266055045872,0.8119266055045872,global row,Global
+Finland,FIN,Europe,Wind energy,6024.746,133000.0,64470.92325551982,0.515256216123911,0.515256216123911,median of 7 listed in Europe,Regional
+France,FRA,Europe,Wind energy,34721.683,136000.0,65000.00000000001,0.5220588235294118,0.5220588235294118,own country,Own country
+French Polynesia,PYF,Oceania,Wind energy,0.078,,41000.0,,,global row,Global
+Gambia (the),GMB,Africa,Wind energy,2.128,202000.0,41000.0,0.7970297029702971,0.7970297029702971,global row,Global
+Georgia,GEO,Eurasia,Wind energy,84.694,66000.0,63000.0,0.045454545454545456,0.045454545454545456,median of 1 listed in Eurasia,Regional
+Germany,DEU,Europe,Wind energy,125894.0,256000.0,78220.40764452635,0.694451532638569,0.694451532638569,own country,Own country
+Ghana,GHA,Africa,Wind energy,0.035,236000.0,41000.0,0.826271186440678,0.826271186440678,global row,Global
+Greece,GRC,Europe,Wind energy,7266.347,204000.0,62000.0,0.696078431372549,0.696078431372549,median of 7 listed in Europe,Regional
+Greenland,GRL,North America,Wind energy,0.088,,59500.0,,,median of 2 listed in North America,Regional
+Grenada,GRD,Central America and the Caribbean,Wind energy,0.224,309000.0,64000.0,0.7928802588996764,0.7928802588996764,median of 1 listed in Central America and the Caribbean,Regional
+Guadeloupe,GLP,Central America and the Caribbean,Wind energy,62.907,,64000.0,,,median of 1 listed in Central America and the Caribbean,Regional
+Guam,GUM,Oceania,Wind energy,0.5,,41000.0,,,global row,Global
+Guatemala,GTM,Central America and the Caribbean,Wind energy,330.777,201000.0,64000.0,0.681592039800995,0.681592039800995,median of 1 listed in Central America and the Caribbean,Regional
+Guyana,GUY,South America,Wind energy,0.45499999999999996,328000.0,47999.99999999999,0.8536585365853658,0.8536585365853658,median of 1 listed in South America,Regional
+Haiti,HTI,Central America and the Caribbean,Wind energy,0.065,211000.0,64000.0,0.6966824644549763,0.6966824644549763,median of 1 listed in Central America and the Caribbean,Regional
+Honduras,HND,Central America and the Caribbean,Wind energy,819.3739999999999,208000.0,64000.0,0.6923076923076923,0.6923076923076923,median of 1 listed in Central America and the Caribbean,Regional
+Hungary,HUN,Europe,Wind energy,729.0,180000.0,62000.0,0.6555555555555556,0.6555555555555556,median of 7 listed in Europe,Regional
+Iceland,ISL,Europe,Wind energy,6.569,122000.0,62000.0,0.4918032786885246,0.4918032786885246,median of 7 listed in Europe,Regional
+India,IND,Other Asia,Wind energy,62688.878,182000.0,49000.0,0.7307692307692307,0.7307692307692307,own country,Own country
+Indonesia,IDN,Other Asia,Wind energy,7.7,109000.0,49000.0,0.5504587155963303,0.5504587155963303,median of 3 listed in Other Asia,Regional
+Iran (Islamic Republic of),IRN,Middle East,Wind energy,634.121,52000.0,49000.0,0.057692307692307696,0.057692307692307696,median of 3 listed in Other Asia,Regional
+Ireland,IRL,Europe,Wind energy,10019.485,190000.0,62444.633631369274,0.6713440335191091,0.6713440335191091,median of 7 listed in Europe,Regional
+Israel,ISR,Middle East,Wind energy,190.0,118000.0,49000.0,0.5847457627118644,0.5847457627118644,median of 3 listed in Other Asia,Regional
+Italy,ITA,Europe,Wind energy,20202.042,168000.0,61999.99999999999,0.6309523809523809,0.6309523809523809,own country,Own country
+Jamaica,JAM,Central America and the Caribbean,Wind energy,274.51,264000.0,64000.0,0.7575757575757576,0.7575757575757576,median of 1 listed in Central America and the Caribbean,Regional
+Japan,JPN,Other Asia,Wind energy,7618.0,212000.0,114171.56734050933,0.4614548710353334,0.4614548710353334,own country,Own country
+Jordan,JOR,Middle East,Wind energy,892.4,246000.0,49000.0,0.8008130081300813,0.8008130081300813,median of 3 listed in Other Asia,Regional
+Kazakhstan,KAZ,Eurasia,Wind energy,717.4,44000.0,63000.0,-0.4318181818181818,0.0,median of 1 listed in Eurasia,Regional
+Kenya,KEN,Africa,Wind energy,57.98,217000.0,41000.0,0.8110599078341014,0.8110599078341014,global row,Global
+Kosovo,XKX,Europe,Wind energy,90.649,95000.0,62000.0,0.3473684210526316,0.3473684210526316,median of 7 listed in Europe,Regional
+Kuwait,KWT,Middle East,Wind energy,3.642,7000.0,49000.0,-6.0,0.0,median of 3 listed in Other Asia,Regional
+Latvia,LVA,Europe,Wind energy,153.999,114000.0,62000.0,0.45614035087719296,0.45614035087719296,median of 7 listed in Europe,Regional
+Lithuania,LTU,Europe,Wind energy,1499.4,95000.0,61999.99999999999,0.34736842105263166,0.34736842105263166,median of 7 listed in Europe,Regional
+Luxembourg,LUX,Europe,Wind energy,281.283,121000.0,62000.0,0.48760330578512395,0.48760330578512395,median of 7 listed in Europe,Regional
+Madagascar,MDG,Africa,Wind energy,0.465,113000.0,41000.0,0.6371681415929203,0.6371681415929203,global row,Global
+Maldives,MDV,Other Asia,Wind energy,2.465,394000.0,49000.0,0.8756345177664975,0.8756345177664975,median of 3 listed in Other Asia,Regional
+Malta,MLT,Europe,Wind energy,0.058,190000.0,62000.0,0.6736842105263158,0.6736842105263158,median of 7 listed in Europe,Regional
+Marshall Islands (the),MHL,Oceania,Wind energy,0.022,406000.0,41000.0,0.8990147783251231,0.8990147783251231,global row,Global
+Martinique,MTQ,Central America and the Caribbean,Wind energy,46.035,,64000.00000000001,,,median of 1 listed in Central America and the Caribbean,Regional
+Mauritania,MRT,Africa,Wind energy,131.19400000000002,176000.0,41000.0,0.7670454545454546,0.7670454545454546,global row,Global
+Mauritius,MUS,Africa,Wind energy,15.236,205000.0,41000.0,0.8,0.8,global row,Global
+Mexico,MEX,Central America and the Caribbean,Wind energy,16880.0,165000.0,64000.0,0.6121212121212121,0.6121212121212121,own country,Own country
+Micronesia (Federated States of),FSM,Oceania,Wind energy,0.943,414000.0,41000.0,0.9009661835748792,0.9009661835748792,global row,Global
+Mongolia,MNG,Other Asia,Wind energy,460.306,56000.0,49000.0,0.125,0.125,median of 3 listed in Other Asia,Regional
+Montenegro,MNE,Europe,Wind energy,295.4,141000.0,62000.00000000001,0.5602836879432624,0.5602836879432624,median of 7 listed in Europe,Regional
+Morocco,MAR,Africa,Wind energy,4714.432,124000.0,41000.0,0.6693548387096774,0.6693548387096774,global row,Global
+Myanmar,MMR,Other Asia,Wind energy,0.02,81000.0,49000.0,0.3950617283950617,0.3950617283950617,median of 3 listed in Other Asia,Regional
+Namibia,NAM,Africa,Wind energy,21.596,151000.0,41000.0,0.7284768211920529,0.7284768211920529,global row,Global
+Nepal,NPL,Other Asia,Wind energy,0.349,120000.0,49000.0,0.5916666666666667,0.5916666666666667,median of 3 listed in Other Asia,Regional
+Netherlands (Kingdom of the),NLD,Europe,Wind energy,11507.927,144000.0,79075.80652883877,0.45086245466084185,0.45086245466084185,median of 7 listed in Europe,Regional
+New Caledonia,NCL,Oceania,Wind energy,56.576,,41000.0,,,global row,Global
+New Zealand,NZL,Oceania,Wind energy,2255.0,120000.0,41000.0,0.6583333333333333,0.6583333333333333,global row,Global
+Nicaragua,NIC,Central America and the Caribbean,Wind energy,730.17,334000.0,64000.0,0.8083832335329342,0.8083832335329342,median of 1 listed in Central America and the Caribbean,Regional
+North Macedonia,MKD,Europe,Wind energy,101.807,155000.0,62000.0,0.6,0.6,median of 7 listed in Europe,Regional
+Norway,NOR,Europe,Wind energy,5524.508,101000.0,62049.77818839253,0.38564576051096505,0.38564576051096505,median of 7 listed in Europe,Regional
+Oman,OMN,Middle East,Wind energy,8.531,60000.0,49000.0,0.18333333333333332,0.18333333333333332,median of 3 listed in Other Asia,Regional
+Pakistan,PAK,Other Asia,Wind energy,2812.272,217000.0,49000.0,0.7741935483870968,0.7741935483870968,median of 3 listed in Other Asia,Regional
+Panama,PAN,Central America and the Caribbean,Wind energy,677.8,254000.0,64000.00000000001,0.7480314960629921,0.7480314960629921,median of 1 listed in Central America and the Caribbean,Regional
+Peru,PER,South America,Wind energy,1655.0390000000002,195000.0,48000.0,0.7538461538461538,0.7538461538461538,median of 1 listed in South America,Regional
+Philippines (the),PHL,Other Asia,Wind energy,1041.66,181000.0,49000.0,0.7292817679558011,0.7292817679558011,median of 3 listed in Other Asia,Regional
+Poland,POL,Europe,Wind energy,15106.759,137000.0,62000.0,0.5474452554744526,0.5474452554744526,median of 7 listed in Europe,Regional
+Portugal,PRT,Europe,Wind energy,13666.949,222000.0,62000.0,0.7207207207207207,0.7207207207207207,median of 7 listed in Europe,Regional
+Puerto Rico,PRI,Central America and the Caribbean,Wind energy,159.0,243000.0,64000.0,0.7366255144032922,0.7366255144032922,median of 1 listed in Central America and the Caribbean,Regional
+Republic of Korea (the),KOR,Other Asia,Wind energy,2680.0,114000.0,52322.611940298506,0.5410297198219429,0.5410297198219429,median of 3 listed in Other Asia,Regional
+Republic of Moldova (the),MDA,Europe,Wind energy,36.915,85000.0,62000.0,0.27058823529411763,0.27058823529411763,median of 7 listed in Europe,Regional
+Romania,ROU,Europe,Wind energy,6772.809,92000.0,62000.0,0.32608695652173914,0.32608695652173914,median of 7 listed in Europe,Regional
+Russian Federation (the),RUS,Eurasia,Wind energy,330.8,84000.0,63000.0,0.25,0.25,median of 1 listed in Eurasia,Regional
+Réunion,REU,Africa,Wind energy,12.1,,41000.0,,,global row,Global
+Saint Kitts and Nevis,KNA,Central America and the Caribbean,Wind energy,5.576,306000.0,64000.00000000001,0.7908496732026143,0.7908496732026143,median of 1 listed in Central America and the Caribbean,Regional
+Samoa,WSM,Oceania,Wind energy,0.217,385000.0,41000.0,0.8935064935064935,0.8935064935064935,global row,Global
+Saudi Arabia,SAU,Middle East,Wind energy,5.0,74000.0,49000.0,0.33783783783783783,0.33783783783783783,median of 3 listed in Other Asia,Regional
+Senegal,SEN,Africa,Wind energy,23.13,182000.0,41000.0,0.7747252747252747,0.7747252747252747,global row,Global
+Serbia,SRB,Europe,Wind energy,898.212,107000.0,62000.0,0.4205607476635514,0.4205607476635514,median of 7 listed in Europe,Regional
+Seychelles,SYC,Africa,Wind energy,4.884,321000.0,41000.0,0.8722741433021807,0.8722741433021807,global row,Global
+Singapore,SGP,Other Asia,Wind energy,0.35,55000.0,49000.0,0.10909090909090909,0.10909090909090909,median of 3 listed in Other Asia,Regional
+Slovakia,SVK,Europe,Wind energy,6.0,156000.0,62000.0,0.6025641025641025,0.6025641025641025,median of 7 listed in Europe,Regional
+Slovenia,SVN,Europe,Wind energy,6.15,266000.0,62000.0,0.7669172932330827,0.7669172932330827,median of 7 listed in Europe,Regional
+Somalia,SOM,Africa,Wind energy,6.0,,41000.0,,,global row,Global
+South Africa,ZAF,Africa,Wind energy,294.25,161000.0,41000.0,0.7453416149068323,0.7453416149068323,global row,Global
+South Georgia and the South Sandwich Islands,SGS,South America,Wind energy,0.011,,48000.0,,,median of 1 listed in South America,Regional
+Spain,ESP,Europe,Wind energy,55647.0,260000.0,51013.04652541916,0.803795974902234,0.803795974902234,own country,Own country
+Sri Lanka,LKA,Other Asia,Wind energy,348.0,173000.0,49000.0,0.7167630057803468,0.7167630057803468,median of 3 listed in Other Asia,Regional
+Sweden,SWE,Europe,Wind energy,19847.0,104000.0,48167.884315009826,0.5368472662018287,0.5368472662018287,own country,Own country
+Switzerland,CHE,Europe,Wind energy,146.0,136000.0,62000.0,0.5441176470588235,0.5441176470588235,median of 7 listed in Europe,Regional
+Syrian Arab Republic (the),SYR,Middle East,Wind energy,1.051,78000.0,49000.0,0.3717948717948718,0.3717948717948718,median of 3 listed in Other Asia,Regional
+Thailand,THA,Other Asia,Wind energy,3673.278,137000.0,49000.0,0.6423357664233577,0.6423357664233577,median of 3 listed in Other Asia,Regional
+Tokelau,TKL,Oceania,Wind energy,0.039,,41000.0,,,global row,Global
+Tonga,TON,Oceania,Wind energy,1.431,362000.0,41000.0,0.8867403314917127,0.8867403314917127,global row,Global
+Trinidad and Tobago,TTO,Central America and the Caribbean,Wind energy,0.027,66000.0,64000.0,0.030303030303030304,0.030303030303030304,median of 1 listed in Central America and the Caribbean,Regional
+Tunisia,TUN,Africa,Wind energy,500.0,77000.0,41000.0,0.4675324675324675,0.4675324675324675,global row,Global
+Türkiye,TUR,Eurasia,Wind energy,21730.713,89000.0,63000.0,0.29213483146067415,0.29213483146067415,own country,Own country
+Ukraine,UKR,Europe,Wind energy,2244.41,64000.0,62000.00000000001,0.031249999999999886,0.031249999999999886,median of 7 listed in Europe,Regional
+United Kingdom of Great Britain and Northern Ireland (the),GBR,Europe,Wind energy,63834.897,177000.0,96045.19589026674,0.4573717746312614,0.4573717746312614,own country,Own country
+United States Virgin Islands,VIR,Central America and the Caribbean,Wind energy,0.272,,63999.99999999999,,,median of 1 listed in Central America and the Caribbean,Regional
+United States of America (the),USA,North America,Wind energy,298200.0,181000.0,46011.36153923541,0.745793582656158,0.745793582656158,own country,Own country
+Uruguay,URY,South America,Wind energy,4748.949,167000.0,48000.0,0.7125748502994012,0.7125748502994012,median of 1 listed in South America,Regional
+Uzbekistan,UZB,Eurasia,Wind energy,15.5,52000.0,63000.0,-0.21153846153846154,0.0,median of 1 listed in Eurasia,Regional
+Vanuatu,VUT,Oceania,Wind energy,6.16,382000.0,41000.0,0.8926701570680629,0.8926701570680629,global row,Global
+Venezuela (Bolivarian Republic of),VEN,South America,Wind energy,60.36,1238000.0,48000.0,0.9612277867528272,0.9612277867528272,median of 1 listed in South America,Regional
+Viet Nam,VNM,Other Asia,Wind energy,909.6860000000001,125000.0,67158.23042236551,0.4627341566210759,0.4627341566210759,median of 3 listed in Other Asia,Regional

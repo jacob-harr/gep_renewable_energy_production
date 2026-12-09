@@ -14,6 +14,7 @@ NatCap TEEMs Global GEP results for renewable energy production
     - ee_r264_correspondence.gpkg
     - IRENA_prod_by_country.csv
     - WB_price_data.csv
+    - IRENA_LCOE.csv
 
 - when running scripts, ensure your current working directory is set to /code/
 
@@ -24,7 +25,6 @@ Either run the run_all.py script or run scripts in the following order:
 3. 03_results_vis.py
 
 ## YET TO IMPLEMENT
-- fig_g switch to looking at input dataset instead of variable name... (P and lambda will never be the sole NA because they come from the same dataset... so they will both be NA or both be available).
 - write-up .qmd file
 
 ### Data References:
