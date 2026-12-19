@@ -11,8 +11,8 @@ price (converted to USD/GWh), and lambda is the resource rent share of
 revenue, using IRENA levelized cost of electricity (LCOE) as the cost
 of production:
 
-    rent_t   = Q_t * (P - LCOE_t)                 for each sub-technology t
-    lambda   = sum_t rent_t / (P * sum_t Q_t)
+    rent_t   = Q_t * (P - LCOE_s)                 for each sub-technology s
+    lambda   = sum_s rent_s / (P * sum_s Q_s)
              = (P - LCOE_w) / P
     GEP      = P x Q x lambda = Q x (P - LCOE_w)
 
@@ -29,17 +29,6 @@ COUNTRY -> LCOE MAPPING
 ../data/IRENA_LCOE.csv (columns: country, Group Technology, Technology,
 LCOE_usd_2019_per_kwh) holds country rows (e.g. Germany onshore wind),
 a few regional rows (Asia and Europe offshore wind) and global rows.
-Each IRENA country is matched, per sub-technology, to the first of:
-
-    1. its own country row
-    2. a regional row for its IRENA cost region or a wider region
-       (e.g. Korea offshore -> Asia)
-    3. the median of the listed countries in its cost region, then in
-       its wider region (e.g. Kenya PV -> South Africa, the only listed
-       African country). The median keeps one high-cost country (e.g.
-       UK solar PV) from setting the value for its whole region.
-    4. the global row
-    5. the median of all rows for that sub-technology
 
 Cost regions follow IRENA's cost-report grouping (Eurasia = Russia,
 Turkey, the Caucasus and Central Asia; Mexico is in Central America and
@@ -168,7 +157,7 @@ corr_gdf = gpd.read_file(os.path.join(data_dir, 'ee_r264_correspondence.gpkg'))
 corr_gdf = corr_gdf[['iso3_r250_id', 'iso3_r250_label', 'iso3_r250_name']]
 
 # --------------- map every IRENA country to an LCOE ---------------
-# Fail loudly on any LCOE label the script does not recognise, so new
+# Fail loudly on any LCOE label the script does not recognize, so new
 # rows are never silently ignored.
 unknown = set(lcoe_df['country']) - set(LCOE_COUNTRY_ISO3) \
     - LCOE_REGION_LABELS - {LCOE_GLOBAL_LABEL}

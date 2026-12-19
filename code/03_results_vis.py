@@ -81,11 +81,7 @@ TECH_COLORS = {
     'Geothermal energy': '#D9534F',
 }
 
-# LCOE source categories (fixed order and colors in every figure).
-# The sources are ordered from most to least specific cost estimate, so
-# they use a single-hue lightness ramp (dark = own country, light =
-# global) rather than unrelated hues. Greys keep the TECH_COLORS as the
-# only chromatic colors in the figures.
+# LCOE source categories 
 SOURCE_ORDER = ['Own country', 'Regional', 'Global']
 SOURCE_COLORS = {
     'Own country': '#252525',
@@ -489,10 +485,7 @@ SIMPLIFY_TOLERANCE_M = 5_000     # simplify borders (metres) for faster drawing
 SMALL_COUNTRY_KM2 = 10_000       # below this, also draw the country as a dot
 DROP_LABELS = {'ATA'}            # Antarctica: no data, takes up a third of the map
 
-# Map styles shared by every map, so GEP = 0 and NA never look alike.
 # NA is the light grey base map (hatched); GEP = 0 is a quiet off-white
-# with a thin grey outline so the countries that earn no rent read as
-# "no value" without dominating the map or vanishing into the white ocean.
 NA_FACE = '#e3e3e3'              # NA (no price, or no IRENA record): base map
 NA_EDGE = '#a3a3a3'              # hatch lines on the NA base
 ZERO_COLOR = '#faf7f0'           # GEP = 0 (LCOE >= P): off-white
@@ -503,11 +496,7 @@ DOT_EDGE = '#4d4d4d'
 DOT_SIZE = 16                    # small-country dot size (points^2)
 
 N_CLASSES = 5                    # quantile classes for the choropleths
-# Log-scaled circles: the circle RADIUS rises by the same step for each
-# tenfold rise in GEP, from CIRCLE_MIN_R_PT at CIRCLE_LOG_FLOOR_USD
-# (smaller values get the minimum) to CIRCLE_MAX_R_PT at the largest GEP
-# of any resource. Scaling the radius (not the area) with log10(GEP)
-# keeps orders of magnitude visibly different.
+# Log-scaled circles
 CIRCLE_MIN_R_PT = 1.0
 CIRCLE_MAX_R_PT = 19.0
 CIRCLE_LOG_FLOOR_USD = 1e4
